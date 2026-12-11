@@ -5,7 +5,10 @@ right half of its basket (recyclable or not). The environment is written in
 pygame / Gymnasium, and the agent is a recurrent PPO (LSTM) that I implemented
 from scratch and trained through a curriculum of increasingly harder stages.
 
-Course project for **Reinforcement Learning** — Varun Ponugoti.
+<p align="center">
+  <img src="assets/demo.gif" alt="The trained Stage 8 robot catching and sorting thrown objects, with trees blocking its view" width="600">
+</p>
+<p align="center"><em>The Stage 8 agent (battery, sensor noise and trees) on a test episode: 7 of 10 throws sorted.</em></p>
 
 ## Curriculum
 
@@ -26,6 +29,7 @@ Each stage starts from the previous stage's trained model.
 
 ```
 tcrobot/
+├── assets/                     # images for this README
 ├── ppo/                        # final approach: recurrent PPO curriculum
 │   ├── PPO_s1.ipynb … PPO_s8.ipynb
 │   ├── envs/                   # one environment file per stage
