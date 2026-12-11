@@ -8,7 +8,6 @@ from scratch and trained through a curriculum of increasingly harder stages.
 <p align="center">
   <img src="assets/demo.gif" alt="The trained Stage 8 robot catching and sorting thrown objects, with trees blocking its view" width="600">
 </p>
-<p align="center"><em>The Stage 8 agent (battery, sensor noise and trees) on a test episode: 7 of 10 throws sorted.</em></p>
 
 ## Curriculum
 
